@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "pip",
-    "google-adk<=1.25.1",
+    "google-adk<=1.28.1",
     "pandas==2.2.3",
     "docker==7.1.0",
     "python-dotenv>=1.1.0",
